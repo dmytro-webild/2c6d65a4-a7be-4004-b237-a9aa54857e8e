@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg?_wi=1"
     />
   </div>
 
@@ -81,7 +81,7 @@ export default function LandingPage() {
       title="Excellence in Every Detail"
       description="At Viking Auto Spa, we combine cutting-edge technology with traditional craftsmanship to ensure your vehicle looks and performs its best."
       subdescription="From express washes to full engine diagnostics, we handle your car with professional care."
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg?_wi=1"
       mediaAnimation="slide-up"
       icon={ShieldCheck}
     />
@@ -97,21 +97,21 @@ export default function LandingPage() {
           title: "Engine Diagnostics & Oil",
           subtitle: "Top tier care",
           description: "High performance oil changes and repair services to keep your engine running smooth.",
-          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg?_wi=1",
         },
         {
           tag: "Detail",
           title: "Interior Deep Cleaning",
           subtitle: "Refresh your ride",
           description: "Deep steam cleaning for upholstery, leather conditioning, and total sanitization.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg?_wi=1",
         },
         {
           tag: "Protection",
           title: "Ceramic Coating",
           subtitle: "Maximum shine",
           description: "Professional ceramic coating that protects your paint and keeps your car shining like new.",
-          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg?_wi=1",
         },
       ]}
       title="Comprehensive Auto Services"
@@ -217,7 +217,7 @@ export default function LandingPage() {
           quote: "My car looks brand new after the elite detailing package!",
           tag: "Ceramic Coating",
           avatarSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-with-phone-car-showroom_1303-21397.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg?_wi=2",
           imageAlt: "happy car owner",
         },
         {
@@ -228,7 +228,7 @@ export default function LandingPage() {
           quote: "Quick oil change and fantastic customer service. Highly recommend.",
           tag: "Oil Change",
           avatarSrc: "http://img.b2bpic.net/free-photo/man-gray-sweater-wipes-car-car-wash_1157-35958.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg?_wi=2",
           imageAlt: "happy car owner",
         },
         {
@@ -239,7 +239,7 @@ export default function LandingPage() {
           quote: "Friendly team and my SUV has never looked cleaner.",
           tag: "Exterior Wash",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193151.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg?_wi=2",
           imageAlt: "happy car owner",
         },
         {
@@ -250,7 +250,7 @@ export default function LandingPage() {
           quote: "Detailed my engine bay perfectly. The best in the city.",
           tag: "Detailing",
           avatarSrc: "http://img.b2bpic.net/free-photo/cheerful-funny-kids-are-trying-fix-broken-car-busy-auto-service_613910-15264.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg?_wi=2",
           imageAlt: "happy car owner",
         },
         {
@@ -261,7 +261,7 @@ export default function LandingPage() {
           quote: "Always professional, always on time. Viking is my go-to.",
           tag: "General Repair",
           avatarSrc: "http://img.b2bpic.net/free-photo/stylish-elegant-woman-car-salon_1157-32014.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg?_wi=2",
           imageAlt: "happy car owner",
         },
       ]}
