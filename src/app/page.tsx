@@ -183,6 +183,7 @@ export default function LandingPage() {
         variant: "gradient-bars"}}
       title="Ready for a Spa Day?"
       description="Book your appointment or get in touch with our team today."
+      buttonText="Request Appointment"
       inputPlaceholder="Your email address"
       tag="Get In Touch"
     />
