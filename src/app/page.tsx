@@ -57,7 +57,7 @@ export default function LandingPage() {
         {
           text: "Call Service",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg?_wi=1"
     />
   </div>
 
@@ -68,7 +68,7 @@ export default function LandingPage() {
       title="Excellence in Every Detail"
       description="At Viking Auto Spa, we combine cutting-edge technology with traditional craftsmanship to ensure your vehicle looks and performs its best."
       subdescription="From express washes to full engine diagnostics, we handle your car with professional care."
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg?_wi=1"
       mediaAnimation="slide-up"
       icon={ShieldCheck}
     />
@@ -80,11 +80,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          tag: "Repair",          title: "Engine Diagnostics & Oil",          subtitle: "Top tier care",          description: "High performance oil changes and repair services to keep your engine running smooth.",          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg"},
+          tag: "Repair",          title: "Engine Diagnostics & Oil",          subtitle: "Top tier care",          description: "High performance oil changes and repair services to keep your engine running smooth.",          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg?_wi=1"},
         {
-          tag: "Detail",          title: "Interior Deep Cleaning",          subtitle: "Refresh your ride",          description: "Deep steam cleaning for upholstery, leather conditioning, and total sanitization.",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg"},
+          tag: "Detail",          title: "Interior Deep Cleaning",          subtitle: "Refresh your ride",          description: "Deep steam cleaning for upholstery, leather conditioning, and total sanitization.",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg?_wi=1"},
         {
-          tag: "Protection",          title: "Ceramic Coating",          subtitle: "Maximum shine",          description: "Professional ceramic coating that protects your paint and keeps your car shining like new.",          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg"},
+          tag: "Protection",          title: "Ceramic Coating",          subtitle: "Maximum shine",          description: "Professional ceramic coating that protects your paint and keeps your car shining like new.",          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg?_wi=1"},
       ]}
       title="Comprehensive Auto Services"
       description="State-of-the-art facilities and experienced staff dedicated to your car's longevity."
@@ -143,15 +143,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "t1",          name: "Alice Johnson",          date: "2024-01-10",          title: "Amazing Results",          quote: "My car looks brand new after the elite detailing package!",          tag: "Ceramic Coating",          avatarSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-with-phone-car-showroom_1303-21397.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg",          imageAlt: "happy car owner"},
+          id: "t1",          name: "Alice Johnson",          date: "2024-01-10",          title: "Amazing Results",          quote: "My car looks brand new after the elite detailing package!",          tag: "Ceramic Coating",          avatarSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-with-phone-car-showroom_1303-21397.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/man-washing-car-carwash-station-wearing-orange-vest_651396-3238.jpg?_wi=2",          imageAlt: "happy car owner"},
         {
-          id: "t2",          name: "David Smith",          date: "2024-01-15",          title: "Very Professional",          quote: "Quick oil change and fantastic customer service. Highly recommend.",          tag: "Oil Change",          avatarSrc: "http://img.b2bpic.net/free-photo/man-gray-sweater-wipes-car-car-wash_1157-35958.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg",          imageAlt: "happy car owner"},
+          id: "t2",          name: "David Smith",          date: "2024-01-15",          title: "Very Professional",          quote: "Quick oil change and fantastic customer service. Highly recommend.",          tag: "Oil Change",          avatarSrc: "http://img.b2bpic.net/free-photo/man-gray-sweater-wipes-car-car-wash_1157-35958.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193575.jpg?_wi=2",          imageAlt: "happy car owner"},
         {
-          id: "t3",          name: "Emma Brown",          date: "2024-02-01",          title: "Best in Town",          quote: "Friendly team and my SUV has never looked cleaner.",          tag: "Exterior Wash",          avatarSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193151.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg",          imageAlt: "happy car owner"},
+          id: "t3",          name: "Emma Brown",          date: "2024-02-01",          title: "Best in Town",          quote: "Friendly team and my SUV has never looked cleaner.",          tag: "Exterior Wash",          avatarSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193151.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/engineer-inspects-car-overhead-lift_482257-76181.jpg?_wi=2",          imageAlt: "happy car owner"},
         {
-          id: "t4",          name: "Chris Wilson",          date: "2024-02-12",          title: "Highly Satisfied",          quote: "Detailed my engine bay perfectly. The best in the city.",          tag: "Detailing",          avatarSrc: "http://img.b2bpic.net/free-photo/cheerful-funny-kids-are-trying-fix-broken-car-busy-auto-service_613910-15264.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg",          imageAlt: "happy car owner"},
+          id: "t4",          name: "Chris Wilson",          date: "2024-02-12",          title: "Highly Satisfied",          quote: "Detailed my engine bay perfectly. The best in the city.",          tag: "Detailing",          avatarSrc: "http://img.b2bpic.net/free-photo/cheerful-funny-kids-are-trying-fix-broken-car-busy-auto-service_613910-15264.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193587.jpg?_wi=2",          imageAlt: "happy car owner"},
         {
-          id: "t5",          name: "Grace Lee",          date: "2024-02-20",          title: "Fast and Reliable",          quote: "Always professional, always on time. Viking is my go-to.",          tag: "General Repair",          avatarSrc: "http://img.b2bpic.net/free-photo/stylish-elegant-woman-car-salon_1157-32014.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg",          imageAlt: "happy car owner"},
+          id: "t5",          name: "Grace Lee",          date: "2024-02-20",          title: "Fast and Reliable",          quote: "Always professional, always on time. Viking is my go-to.",          tag: "General Repair",          avatarSrc: "http://img.b2bpic.net/free-photo/stylish-elegant-woman-car-salon_1157-32014.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3036.jpg?_wi=2",          imageAlt: "happy car owner"},
       ]}
       title="What Our Customers Say"
       description="Real feedback from our satisfied car owners."
